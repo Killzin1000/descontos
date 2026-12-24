@@ -1,0 +1,27 @@
+{
+  "name": "grupo-descontos-bot",
+  "version": "0.1.0",
+  "description": "Sistema multi-agente para garimpar ofertas do Mercado Livre, gerar copy humanizada e disparar no WhatsApp.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "hunt": "tsx src/index.ts hunt",
+    "dispatch": "tsx src/index.ts dispatch",
+    "cycle": "tsx src/index.ts cycle",
+    "status": "tsx src/index.ts status",
+    "cron": "tsx src/index.ts cron"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "node-cron": "^3.0.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
